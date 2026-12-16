@@ -16,7 +16,6 @@ My goal was to take raw employee data, validate it using SQL and Excel, and buil
 
 ## Tools I Used
 - **Power BI:** Interactive charts, funnel visual, pivot table, KPI cards, and slicers (`HrAnalytics1.pbix`)
-- **SQL:** Queries to break down attrition rates by department, overtime, and salary slab (`hr_analytics.sql`)
 - **Excel:** Initial data exploration and column checks
 
 ## What I Did During Data Prep
